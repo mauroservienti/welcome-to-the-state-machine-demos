@@ -1,4 +1,4 @@
-<Project Sdk="Aspire.AppHost.Sdk/17.0.0">
+<Project Sdk="Aspire.AppHost.Sdk/17.0.1">
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
@@ -9,8 +9,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Aspire.Hosting.PostgreSQL" Version="17.0.0" />
-    <PackageReference Include="Aspire.Hosting.RabbitMQ" Version="17.0.0" />
+    <PackageReference Include="Aspire.Hosting.PostgreSQL" Version="17.0.1" />
+    <PackageReference Include="Aspire.Hosting.RabbitMQ" Version="17.0.1" />
     <PackageReference Include="Particular.Aspire.Hosting.ServicePlatform" Version="1.2.0" />
   </ItemGroup>
 
